@@ -23,6 +23,10 @@ Built for employers, so the code is private and the details are generalised.
 - **Enforce permissions at retrieval.** A prompt is not an access-control layer.
 - **Make handoff part of the design.** Confirmation steps and human review belong in the workflow from the start.
 
+## Open source
+
+- **[PyVista](https://github.com/pyvista/pyvista/pull/9711):** re-enabled six plotting tests on macOS that had been skipped because of an old CI problem.
+
 ## Tools I use most
 
 - **Agents and evaluation:** LangGraph, LangSmith, LLM-as-judge, tool calling, structured outputs
