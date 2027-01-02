@@ -26,6 +26,7 @@ Built for employers, so the code is private and the details are generalised.
 ## Open source
 
 - **[PyVista](https://github.com/pyvista/pyvista/pull/9711):** re-enabled six plotting tests on macOS that had been skipped because of an old CI problem.
+- **[pointblank](https://github.com/posit-dev/pointblank/pull/1008):** `Schema(tbl=...)` now accepts CSV and Parquet paths, GitHub URLs and database connection strings, not only loaded tables.
 
 ## Tools I use most
 
