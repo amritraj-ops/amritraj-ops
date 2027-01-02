@@ -40,7 +40,7 @@ flowchart LR
 
 `Python` `multi-agent` `MCP` `sandboxing` `Docker`
 
-### [LinkedIn MCP server](https://github.com/AmmYoo7/linkedin-safe-mcp)
+### [LinkedIn MCP server](https://github.com/amritraj-ops/linkedin-safe-mcp)
 
 Lets AI agents publish posts through LinkedIn's official API, search public job listings and track applications in a local database. It never asks for a LinkedIn password or session cookie.
 
